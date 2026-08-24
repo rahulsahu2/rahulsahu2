@@ -26,12 +26,12 @@ export const profileData: ProfileConfig = {
       "Beyond technical work, I am deeply committed to mentorship and social contribution. I actively assist job seekers with resume reviews, interview preparation, and technical upskilling, and dedicate time to grassroots community initiatives.",
   },
 
-  // Placeholders - replace with your actual values
-  location: 'India',
-  email: 'YOUR_EMAIL', // e.g. rahul@example.com
-  github: 'YOUR_GITHUB_USERNAME', // e.g. rahul-sahu
-  linkedin: 'YOUR_LINKEDIN_URL', // e.g. https://www.linkedin.com/in/YOUR_PROFILE
-  website: 'https://YOUR_DOMAIN', // e.g. https://YOUR_GITHUB_USERNAME.github.io/
+  // Real profile details fetched from GitHub profile https://github.com/rahulsahu2/
+  location: 'Gurgaon, India',
+  email: 'rahulsahu@example.com',
+  github: 'rahulsahu2',
+  linkedin: 'https://bit.ly/rahul-sahu',
+  website: 'https://github.com/rahulsahu2',
 
   currentRole: {
     title: 'Senior Software Engineer',
