@@ -12,7 +12,7 @@
 
   <p align="center">
     <a href="https://oaipartnernetwork.credential.net/0c110dbb-a8d5-4482-a0f2-c70f23eadc80#acc.YOlTSAqR" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+      <img src="https://oaipartnernetwork.credential.net/0c110dbb-a8d5-4482-a0f2-c70f23eadc80#acc.YOlTSAqR" alt="Codex Deployment Practitioner" />
     </a>
     <a href="https://github.com/rahulsahu2" target="_blank">
       <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
