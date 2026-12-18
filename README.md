@@ -10,6 +10,19 @@
     <em>Full-Stack Architecture &bull; AI & Workflow Automation &bull; Scalable Systems</em>
   </p>
 
+  <p align="center">
+    <a href="https://oaipartnernetwork.credential.net/0c110dbb-a8d5-4482-a0f2-c70f23eadc80#acc.YOlTSAqR" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://github.com/rahulsahu2" target="_blank">
+      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+    <a href="mailto:rahulsahu@example.com">
+      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    <img src="https://komarev.com/ghpvc/?username=rahulsahu2&style=for-the-badge&color=0284c7&label=PROFILE+VIEWS" alt="Profile Views" />
+  </p>
+
   <!-- Badges bar -->
   <p align="center">
     <a href="https://bit.ly/rahul-sahu" target="_blank">
